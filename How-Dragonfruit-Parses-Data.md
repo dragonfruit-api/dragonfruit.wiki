@@ -1,22 +1,26 @@
-Dragonfruit produces APIs and data models using the sample data 
+The goal of Dragonfruit is to make data accessible by parsing it into models and APIs in a predictable way and then serve those APIs.  
+
+[ data ] -> [ parser ] -> [ server ]
+
 
 # Parsing JSON
-Dragonfruit tries to parse JSON information in predictable ways.  It translates JSON objects into Swagger models which can be accessed by API endpoints and filtered by queries.  
+Dragonfruit translates JSON objects into Swagger models which can be accessed by API endpoints and filtered by queries.  
 
-Dragonfruit will store your sample data as the **Example** in the Swagger specification for each element.
+Dragonfruit will store your sample data as the **Example** for properties and elements in the Swagger specification.
 
-Sample data property names are transferred directly to the Swagger model property name.  Query parameters are similarly named after the 
+The property names in your sample data  will become the property names in the Swagger model.  Query parameters are similarly named after the property they query:
 
-## Parsing Simple Data Types
+
+## Simple Data Types
 ### Numbers
-#### Integers
-If the number is a whole number (no decimal place):
 
-* **Type:** Integer
-* **Format:** null
-* **Parameters:** 
-    * [property name] - 
+* **Type:** Integer or Float
+* **Query Parameters:** 
+    * [property name]: query must exactly match the value given
 
+If the number in the sample data is a whole number (no decimal place), the property will be an integer, otherwise it will be a float.  
+
+**Note:** strings with numbers in them (like `"123"`) will be parsed as strings.  
 
 
 # 
