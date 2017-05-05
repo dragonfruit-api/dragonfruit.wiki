@@ -22,13 +22,53 @@ would by queryable like this
 ## Simple Data Types
 ### Numbers
 
+If the number in the sample data is a whole number (no decimal place), the property will be an integer, otherwise it will be a float.  
+**Note:** strings with numbers in them (like `"123"`) will be parsed as strings.  
+
 * **Type:** Integer or Float
 * **Query Parameters:** 
-    * [property name]: query must exactly match the value given
+    * **[property name]:** return records in which the field exactly matches the value in the query
+    * **[property name]RangeStart:** Return records greater than the value in the query
+    * **[property name]RangeEnd:** Return records less than the value in the query
 
-If the number in the sample data is a whole number (no decimal place), the property will be an integer, otherwise it will be a float.  
+#### Example
+This sample data:
 
-**Note:** strings with numbers in them (like `"123"`) will be parsed as strings.  
+    {
+        "intField":1,
+        "floatField":1.1
+    }
+
+Would return this Swagger model: 
+
+With these queries:
+
+    {
+        name: "intFieldRangeStart",
+        type: "integer"
+    },
+    {
+        name: "intFieldRangeEnd",
+        type: "integer"
+    },
+    {
+        name: "intField",
+        type: "integer"
+    },
+    {
+        name: "floatFieldRangeStart",
+        type: "number"
+    },
+    {
+        name: "floatFieldRangeEnd",
+        type: "number"
+    },
+    {
+        name: "floatField",
+        type: "number"
+    }
+
+
 
 
 # 
