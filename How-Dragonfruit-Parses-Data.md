@@ -41,6 +41,23 @@ This sample data:
 
 Would return this Swagger model: 
 
+    Sample: {
+        properties: {
+            SampleId: {
+                title: "SampleId",
+                type: "integer"
+            },
+            floatField: {
+                type: "number",
+                example: 1.1
+            },
+            intField: {
+                type: "integer",
+                example: 1
+            }
+        }
+    }
+
 With these queries:
 
     {
