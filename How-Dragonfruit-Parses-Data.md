@@ -8,8 +8,16 @@ Dragonfruit translates JSON objects into Swagger models which can be accessed by
 
 Dragonfruit will store your sample data as the **Example** for properties and elements in the Swagger specification.
 
-The property names in your sample data  will become the property names in the Swagger model.  Query parameters are similarly named after the property they query:
+The property names in your sample data  will become the property names in the Swagger model.  Query parameters are similarly named after the property they query.  For example, this sample data
 
+    {
+        "numField":1,
+        "textField":"some text"
+    }
+
+would by queryable like this 
+
+`http://your.api/api/resource/?numField=1&textField=some%20text` 
 
 ## Simple Data Types
 ### Numbers
