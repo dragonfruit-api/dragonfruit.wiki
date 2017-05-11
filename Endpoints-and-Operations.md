@@ -1,0 +1,1 @@
+Dragonfruit's API endpoints follow the pattern of `/type/{id}/subtype/{sub_id}/subtype2/{subtype2_id}...`.  The root type and endpoint route is specified when the command line is run, while subtypes are named 
