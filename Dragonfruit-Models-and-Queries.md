@@ -26,7 +26,8 @@ would by queryable like this
 | String         | hello          | String     | -            | [fieldName] |
 | String         | em@example.com | String     | email        | [fieldName] |
 | String         | d6b7dde2-&#8203;0f82-&#8203;4f85-&#8203;b906-&#8203;42704813ff16 | String     | UUID         | [fieldName] |
-
+| String         | 2017-05-19&#8203;T16:59:25Z | String     | DateTime | [fieldName]<br>[fieldName]RangeStart<br>[fieldName]RangeEnd |
+| String         | 2017-05-19 | String     | Date | [fieldName]<br>[fieldName]RangeStart<br>[fieldName]RangeEnd |
 
 ## Simple Data Types
 ### Numbers
