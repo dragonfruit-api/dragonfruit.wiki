@@ -19,6 +19,15 @@ would by queryable like this
 
 `http://your.api/api/resource/?numField=1&textField=some%20text` 
 
+| JSON Data Type | Example        | Model Type | Model Format | Queries |
+| -------------  | -------------- | ---------- | ------------ | ------- |
+| Number         | 123            | Integer    | -            | [fieldName]<br>[fieldName]RangeStart<br>[fieldName]RangeEnd |
+| Number         | 123.23         | Float      | -            | [fieldName]<br>[fieldName]RangeStart<br>[fieldName]RangeEnd |
+| String         | hello          | String     | -            | [fieldName] |
+| String         | em@example.com | String     | email        | [fieldName] |
+| String         | d6b7dde2-&#8203;0f82-&#8203;4f85-&#8203;b906-&#8203;42704813ff16 | String     | UUID         | [fieldName] |
+
+
 ## Simple Data Types
 ### Numbers
 
