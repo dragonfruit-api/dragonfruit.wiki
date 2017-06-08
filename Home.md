@@ -2,7 +2,7 @@
 
 The Dragonfruit project contains several repositories:
 * [Dragonfruit Core](https://github.com/ideo/dragonfruit) - the internal libraries for Dragonfruit (mainly for people who want to develop new functionality)
-* [Dragonfruit CLI](https://github.com/ideo/dragonfruit-cli) - a command line interface for Dragonfruit (
+* [Dragonfruit CLI](https://github.com/ideo/dragonfruit-cli) - a command line interface for Dragonfruit
 * [Dragonfruit Starter](https://github.com/ideo/dragonfruit-starter) - a quickstart example project
 * [Dragonfruit Testing](https://github.com/ideo/dragonfruit-testing) - integration tests for Dragonfruit
 
