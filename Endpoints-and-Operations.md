@@ -60,5 +60,5 @@ Dragonfruit creates standard operations for each endpoint.  For "collection" end
 | /trees/{id}/branches/{branchId} | GET, PUT, PATCH and DELETE |
 
 # Querying with GET
-Any "collection" endpoint (ones not ending with an `{id}` parameter) are queryable using GET parameters. Typically any simple (non array) property can be queried (see Q.  
+Any "collection" endpoint (ones not ending with an `{id}` parameter) are queryable using GET parameters. Typically any simple (non array) property can be queried (see [Models and Queries](https://github.com/ideo/dragonfruit/wiki/Dragonfruit-Models-and-Queries) for the specific queries you can do based on the sample data).  Queries are logical ANDs - only results which match all query parameters will be returned.  
 
