@@ -1,9 +1,4 @@
-The goal of Dragonfruit is to make data accessible by parsing it into models and APIs in a predictable way and then serve those APIs.  
-
-[ data ] -> [ parser ] -> [ server ]
-
-
-# Parsing JSON
+# Models, Properties and Queries
 Dragonfruit translates JSON objects into Swagger models which can be accessed by API endpoints and filtered by queries.  
 
 Dragonfruit will store your sample data as the **Example** for properties and elements in the Swagger specification.
