@@ -1,4 +1,4 @@
-Dragonfruit is a tool which creates APIs from sample data.  It allows designers, developers, and data modelers to work closely with data and to quickly build and tweak data models and applications. 
+**TL;DR:** Dragonfruit is a tool which creates APIs from example data.  It allows designers, developers, and data modelers to collaborate better and to quickly iterate APIs, applications, and data models. 
 
 The Dragonfruit project contains several repositories:
 * [Dragonfruit Core](https://github.com/ideo/dragonfruit) - the internal libraries for Dragonfruit (mainly for people who want to develop new functionality)
