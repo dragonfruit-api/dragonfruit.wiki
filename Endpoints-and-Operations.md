@@ -5,6 +5,7 @@ The goal of Dragonfruit is to make data accessible by parsing it into models and
 This allows you to take data that looks like this:
 
     {
+        "fruitId":1234,
         "fruitType":"dragonfruit",
         "fruitColor":"red"
     }
@@ -61,10 +62,12 @@ Dragonfruit creates standard operations for each endpoint.  For "collection" end
 | /trees/{id}/branches/{branchId} | GET, PUT, PATCH and DELETE |
 
 # Querying with GET
-Any "collection" endpoint (ones not ending with an `{id}` parameter) are queryable using GET parameters. Typically any simple (non array) property can be queried (see [Models and Queries](https://github.com/ideo/dragonfruit/wiki/Dragonfruit-Models-and-Queries) for the specific queries you can do based on the sample data).  Queries are logical ANDs - only results which match all query parameters will be returned.  
+Any "collection" endpoint (ones not ending with an `{id}` parameter) are queryable using GET parameters. Typically any simple (non array) property can be queried (see [Models and Queries](https://github.com/ideo/dragonfruit/wiki/Dragonfruit-Models-and-Queries) for the specific queries you can do based on the sample data).  
+
+Queries are logical ANDs - only results which match all query parameters will be returned.  
+For example `http://your.site/api/fruits?fruitType=dragonfruit&fruitColor=red` would return only fruits which have the type of "dragonfruit" and the color "red."
 
 # Creating New Entities with POST
 New items can be added with POSTs to the appropriate collection API. 
 
-`http://your.site/api/fruits?fruitType=dragonfruit&fruitColor=red`
-
+`http://your.site/api/fruits`
