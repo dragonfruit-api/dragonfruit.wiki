@@ -30,11 +30,11 @@ By convention, Dragonfruit pluralizes route names.
 
 # Operations on Endpoints
 Dragonfruit uses HTTP verbs to distinguish the type of operation done on an endpoint.  Dragonfruit uses the following semantics for operations on endpoints:
-GET - retrieve objects
-POST - add a single new object
-PUT - replace/overwrite an existing object in its entirety
-PATCH - partially replace an existing object
-DELETE - delete an object
+* **GET** - retrieve objects
+* **POST** - add a single new object
+* **PUT** - replace/overwrite an existing object in its entirety
+* **PATCH** - partially replace an existing object
+* **DELETE** - delete an object
 
 Dragonfruit creates standard operations for each endpoint.  For "collection" endpoints (endpoints ending in a slash) Dragonfruit will create GET and POST operations.  For "individual" endpoints, Dragonfruit will create GET, PUT, PATCH and DELETE operations.  So, for the endpoints above:
 
