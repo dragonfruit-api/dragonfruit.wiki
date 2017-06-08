@@ -51,8 +51,10 @@ Dragonfruit uses HTTP verbs to distinguish the type of operation done on an endp
 
 Dragonfruit creates standard operations for each endpoint.  For "collection" endpoints (endpoints ending in a slash) Dragonfruit will create GET and POST operations.  For "individual" endpoints, Dragonfruit will create GET, PUT, PATCH and DELETE operations.  So, for the endpoints above:
 
-    /trees/ GET, POST
-    /trees/{id} GET, PUT, PATCH and DELETE 
-    /trees/{id}/branches/  GET, POST
-    /trees/{id}/branches/{branchId} GET, PUT, PATCH and DELETE 
+| Endpoint                        | Operations                 |
+| --------------------------------| -------------------------- |
+| /trees/                         | GET, POST                  |
+| /trees/{id}                     | GET, PUT, PATCH and DELETE |
+| /trees/{id}/branches/           | GET, POST                  |
+| /trees/{id}/branches/{branchId} | GET, PUT, PATCH and DELETE |
 
