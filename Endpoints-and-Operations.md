@@ -11,7 +11,7 @@ This allows you to take data that looks like this:
 
 and turn it into API endpoints you can query like this:
 
-`http://your.site/api/?fruitType=dragonfruit&fruitColor=red`
+`http://your.site/api/fruits?fruitType=dragonfruit&fruitColor=red`
 
 # Endpoints
 Dragonfruit's API endpoints follow the pattern of `/type/{id}/subtype/{sub_id}/subtype2/{subtype2_id}...`.  The root type and endpoint route is specified when the command line is run, while subtypes are named after the field in the sample data they come from.  
@@ -62,4 +62,9 @@ Dragonfruit creates standard operations for each endpoint.  For "collection" end
 
 # Querying with GET
 Any "collection" endpoint (ones not ending with an `{id}` parameter) are queryable using GET parameters. Typically any simple (non array) property can be queried (see [Models and Queries](https://github.com/ideo/dragonfruit/wiki/Dragonfruit-Models-and-Queries) for the specific queries you can do based on the sample data).  Queries are logical ANDs - only results which match all query parameters will be returned.  
+
+# Creating New Entities with POST
+New items can be added with POSTs to the appropriate collection API. 
+
+`http://your.site/api/fruits?fruitType=dragonfruit&fruitColor=red`
 
