@@ -1,3 +1,16 @@
+The goal of Dragonfruit is to make data accessible by parsing it into models and APIs in a predictable way and then serve those APIs.  
+
+[ data ] -> [ parser ] -> [ server ]
+
+This allows you to take data that looks like this:
+    {
+        "fruitType":"dragonfruit",
+        "fruitColor":"red"
+    }
+
+and turn it into API endpoints you can query like this:
+`http://your.site/api/?fruitType=dragonfruit&fruitColor=red`
+
 # Endpoints
 Dragonfruit's API endpoints follow the pattern of `/type/{id}/subtype/{sub_id}/subtype2/{subtype2_id}...`.  The root type and endpoint route is specified when the command line is run, while subtypes are named after the field in the sample data they come from.  
 
