@@ -9,6 +9,7 @@ This allows you to take data that looks like this:
     }
 
 and turn it into API endpoints you can query like this:
+
 `http://your.site/api/?fruitType=dragonfruit&fruitColor=red`
 
 # Endpoints
@@ -57,4 +58,7 @@ Dragonfruit creates standard operations for each endpoint.  For "collection" end
 | /trees/{id}                     | GET, PUT, PATCH and DELETE |
 | /trees/{id}/branches/           | GET, POST                  |
 | /trees/{id}/branches/{branchId} | GET, PUT, PATCH and DELETE |
+
+# Querying with GET
+Any "collection" endpoint (ones not ending with an `{id}` parameter) are queryable using GET parameters. Typically any simple (non array) property can be queried (see Q.  
 
