@@ -3,6 +3,7 @@ The goal of Dragonfruit is to make data accessible by parsing it into models and
 [ data ] -> [ parser ] -> [ server ]
 
 This allows you to take data that looks like this:
+
     {
         "fruitType":"dragonfruit",
         "fruitColor":"red"
