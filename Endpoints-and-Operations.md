@@ -42,8 +42,6 @@ If that sounds confusing, here's an example:
     /trees/{id}/branches/
     /trees/{id}/branches/{branchId}
 
-By convention, Dragonfruit pluralizes route names.
-
 # Operations on Endpoints
 Dragonfruit uses HTTP verbs to distinguish the type of operation done on an endpoint.  Dragonfruit uses the following semantics for operations on endpoints:
 * **GET** - retrieve objects
