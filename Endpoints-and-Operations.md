@@ -1,4 +1,4 @@
-=Dragonfruit makes data accessible by parsing it into models and APIs in a predictable way and then serving those APIs.  
+Dragonfruit makes data accessible by parsing it into models and APIs in a predictable way and then serving those APIs.  
 
 [ data ] -> [ parser ] -> [ server ]
 
