@@ -1,4 +1,4 @@
-The goal of Dragonfruit is to make data accessible by parsing it into models and APIs in a predictable way and then serve those APIs.  
+=Dragonfruit makes data accessible by parsing it into models and APIs in a predictable way and then serving those APIs.  
 
 [ data ] -> [ parser ] -> [ server ]
 
