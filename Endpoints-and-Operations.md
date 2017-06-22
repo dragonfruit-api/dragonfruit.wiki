@@ -19,7 +19,7 @@ Dragonfruit's API endpoints follow the pattern of `/type/{id}/subtype/{sub_id}/s
 
 For any given type of data, Dragonfruit will create a "collection" endpoint ending in a slash (`/type/`, `/type/{id}/subtype/`) for querying multiple items and creating new ones and a "single" endpoint (`/type/{id}`, `/type/{id}/subtype/{sub_id}`) for loading and manipulating single items.
 
-That sounds confusing so here's an example:
+If that sounds confusing, here's an example:
 
 **sample_data.json:**
 
