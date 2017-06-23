@@ -114,7 +114,7 @@ would result in an item that looks like this:
     }
 ```
 
-PUT-ing the same data would change the item like this:
+PUT-ing the same data would change the item to this:
 ```json
     {
         "fruitColor":"green"
