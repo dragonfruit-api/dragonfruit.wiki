@@ -3,13 +3,13 @@ Dragonfruit makes data accessible by parsing it into models and APIs in a predic
 [ data ] -> [ parser ] -> [ server ]
 
 This allows you to take data that looks like this:
-
+```json
     {
         "fruitId":1234,
         "fruitType":"dragonfruit",
         "fruitColor":"red"
     }
-
+```
 and turn it into API endpoints you can query like this:
 
 `http://your.site/api/fruits?fruitType=dragonfruit&fruitColor=red`
@@ -25,17 +25,21 @@ If that sounds confusing, here's an example:
 
 **sample_data.json:**
 
-
+```json
     {
         "id":123,
         "branch":[
-             "branchId":123
+             {
+                "branchId":123
+             }
         ]
     }
-
+```
 **Command:**
 
-`dragonfruit -type=tree -file=sample_data.json`
+```bash 
+dragonfruit -type=tree -file=sample_data.json
+```
 
 **Endpoints:**
 
@@ -70,20 +74,44 @@ For example `http://your.site/api/fruit?fruitType=dragonfruit&fruitColor=red` wo
 # Creating New Entities with POST
 New items can be added with POSTs to the appropriate collection API. 
 
-POSTing the data 
+POST-ing the data 
 
+```json
     {
         "fruitId":1234,
         "fruitType":"dragonfruit",
         "fruitColor":"red"
     }
+```
 
 to `http://your.site/api/fruits` will create an item that would then be retrievable by a GET operation.
 
-**Note:** Dragonfruit doesn't currently normalize or resolve ID conflicts. It assumes your application is doing that.
+**Note:** Dragonfruit doesn't currently normalize or resolve or reject duplicate IDs. It assumes your application is doing that.
 
 # Updating Items with PUT and PATCH
-PUT operations replace items in their entirety, PATCH options replace 
+PUT operations replace items in their entirety, PATCH options replace items partially.  
 
+For example, starting with an item like this:
+```json
+    {
+        "fruitId":1234,
+        "fruitType":"dragonfruit",
+        "fruitColor":"red"
+    }
+```
+PATCH-ing this data:
+```json
+    {
+        "fruitColor":"green"
+    }
+```
+would result in an item that looks like this: 
+```json
+    {
+        "fruitId":1234,
+        "fruitType":"dragonfruit",
+        "fruitColor":"green"
+    }
+```
 
-
+PUT-ing th
