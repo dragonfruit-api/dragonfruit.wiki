@@ -1,4 +1,4 @@
-Dragonfruit makes data accessible by parsing it into models and APIs in a predictable way and then serving those APIs.  
+Dragonfruit makes data accessible by parsing it into models and APIs and then serving those APIs.  
 
 [ data ] -> [ parser ] -> [ server ]
 
@@ -120,3 +120,6 @@ PUT-ing the same data would change the item to this:
         "fruitColor":"green"
     }
 ```
+
+# Deleting Items with DELETE
+You can delete an item by sending an HTTP DELETE request to the item's endpoint.  
