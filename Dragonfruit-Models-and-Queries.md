@@ -14,6 +14,8 @@ would by queryable like this
 
 `http://your.api/api/resource/?numField=1&textField=some%20text` 
 
+Here's a quick summary of how Dragonfruit translates JSON data to datapoints in your model and into queries:
+
 | JSON Data Type | Example        | Model Type | Model Format | Queries |
 | -------------  | -------------- | ---------- | ------------ | ------- |
 | Number         | 123            | Integer    | -            | [fieldName]<br>[fieldName]RangeStart<br>[fieldName]RangeEnd |
@@ -25,10 +27,10 @@ would by queryable like this
 | String         | 2017-05-19 | String     | Date | [fieldName]<br>[fieldName]RangeStart<br>[fieldName]RangeEnd |
 
 ## Simple Data Types
-### Numbers
+### Integers and Floats
 
 If the number in the sample data is a whole number (no decimal place), the property will be an integer, otherwise it will be a float.  
-**Note:** strings with numbers in them (like `"123"`) will be parsed as strings.  
+**Note:** Dragonfruit parses explicit strings with numbers in it (like `"123"`) as strings.  
 
 * **Type:** Integer or Float
 * **Query Parameters:** 
