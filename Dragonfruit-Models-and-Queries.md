@@ -4,12 +4,12 @@ Dragonfruit translates JSON objects into Swagger models which can be accessed by
 Dragonfruit will store your sample data as the **Example** for properties and elements in the Swagger specification.
 
 The property names in your sample data  will become the property names in the Swagger model.  Query parameters are similarly named after the property they query.  For example, this sample data
-
+```json
     {
-        "numField":1,
-        "textField":"some text"
+        "numField": 1,
+        "textField": "some text"
     }
-
+```
 would by queryable like this 
 
 `http://your.api/api/resource/?numField=1&textField=some%20text` 
@@ -40,58 +40,59 @@ If the number in the sample data is a whole number (no decimal place), the prope
 
 #### Example
 This sample data:
-
+```json
     {
-        "intField":1,
-        "floatField":1.1
+        "intField": 1,
+        "floatField": 1.1
     }
-
+```
 Would return this Swagger model: 
-
-    Sample: {
-        properties: {
-            SampleId: {
-                title: "SampleId",
-                type: "integer"
+```json
+    "Sample": {
+        "properties": {
+            "SampleId": {
+                "title": "SampleId",
+                "type": "integer"
             },
-            floatField: {
-                type: "number",
-                example: 1.1
+            "floatField": {
+                "type": "number",
+                "example": 1.1
             },
-            intField: {
-                type: "integer",
-                example: 1
+            "intField": {
+                "type": "integer",
+                "example": 1
             }
         }
     }
-
+```
 With these queries:
 
+```json
     {
-        name: "intFieldRangeStart",
-        type: "integer"
+        "name": "intFieldRangeStart",
+        "type": "integer"
     },
     {
-        name: "intFieldRangeEnd",
-        type: "integer"
+        "name": "intFieldRangeEnd",
+        "type": "integer"
     },
     {
-        name: "intField",
-        type: "integer"
+        "name": "intField",
+        "type": "integer"
     },
     {
-        name: "floatFieldRangeStart",
-        type: "number"
+        "name": "floatFieldRangeStart",
+        "type": "number"
     },
     {
-        name: "floatFieldRangeEnd",
-        type: "number"
+        "name": "floatFieldRangeEnd",
+        "type": "number"
     },
     {
-        name: "floatField",
-        type: "number"
+        "name": "floatField",
+        "type": "number"
     }
-
+```
 
 
 
