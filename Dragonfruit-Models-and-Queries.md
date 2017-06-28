@@ -51,10 +51,6 @@ Would return this Swagger model:
 ```json
     "Sample": {
         "properties": {
-            "SampleId": {
-                "title": "SampleId",
-                "type": "integer"
-            },
             "floatField": {
                 "type": "number",
                 "example": 1.1
@@ -119,6 +115,12 @@ Emails:
 * **Validation Rule:** The string must match the regular expression `(?i)[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,4}`
 * **Format Label:** email
 
+UUID:
+* **Type:** UUID
+* **Query Parameters:** 
+    * **[property name]:** return records in which the field exactly matches the value in the query
+* **Validation Rule:** The string must match the regular expression `[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}`
+* **Format Label:** uuid
 
 Date Time:
 * **Type:** Date Time
