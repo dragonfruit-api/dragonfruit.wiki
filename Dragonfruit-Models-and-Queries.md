@@ -73,33 +73,6 @@ With these queries:
 |floatFieldRangeEnd|integer|Items which have floatFields less than or equal to the the query value|
 |floatField|integer|Items which have floatFields equal to the query value |
 
-```json
-    {
-        "name": "intFieldRangeStart",
-        "type": "integer"
-    },
-    {
-        "name": "intFieldRangeEnd",
-        "type": "integer"
-    },
-    {
-        "name": "intField",
-        "type": "integer"
-    },
-    {
-        "name": "floatFieldRangeStart",
-        "type": "number"
-    },
-    {
-        "name": "floatFieldRangeEnd",
-        "type": "number"
-    },
-    {
-        "name": "floatField",
-        "type": "number"
-    }
-```
-
 ### Strings 
 Dragonfruit will translate strings in your sample data into string fields in its model. All string fields are able to be queried directly.  Dragonfruit will detect strings which are UUIDs, email addresses, dates and datetime, and add the format, additional validation rules, and in some cases additional queries.  
 
@@ -108,6 +81,30 @@ Strings:
 * **Query Parameters:** 
     * **[property name]:** return records in which the field exactly matches the value in the query
 
+#### Example
+This sample data:
+```json
+    {
+        "stringField": "hello"
+    }
+```
+Would return this Swagger model: 
+```json
+    "Sample": {
+        "properties": {
+            "stringField": {
+                "type": "string",
+                "example": "hello"
+            }
+        }
+    }
+```
+With these queries:
+
+| Query Field | Type | Returns |
+|-------------|------|---------|
+|stringField|string|Items which have stringFields equal to the query value |
+
 Emails:
 * **Type:** Email Address
 * **Query Parameters:** 
@@ -115,12 +112,62 @@ Emails:
 * **Validation Rule:** The string must match the regular expression `(?i)[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,4}`
 * **Format Label:** email
 
+#### Example
+This sample data:
+```json
+    {
+        "emailField": "me@example.com"
+    }
+```
+Would return this Swagger model: 
+```json
+    "Sample": {
+        "properties": {
+            "emailField": {
+                "type": "string",
+                "format": "email",
+                "example": "me@example.com"
+            }
+        }
+    }
+```
+With these queries:
+
+| Query Field | Type | Returns |
+|-------------|------|---------|
+|emailField|string|Items which have emailFields equal to the query value |
+
 UUID:
 * **Type:** UUID
 * **Query Parameters:** 
     * **[property name]:** return records in which the field exactly matches the value in the query
 * **Validation Rule:** The string must match the regular expression `[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}`
 * **Format Label:** uuid
+
+#### Example
+This sample data:
+```json
+    {
+        "uuidField": "fc47c0d1-713d-4ee5-8af0-a593a2b35a12"
+    }
+```
+Would return this Swagger model: 
+```json
+    "Sample": {
+        "properties": {
+            "uuidField": {
+                "type": "string",
+                "format": "uuid",
+                "example": "fc47c0d1-713d-4ee5-8af0-a593a2b35a12"
+            }
+        }
+    }
+```
+With these queries:
+
+| Query Field | Type | Returns |
+|-------------|------|---------|
+|emailField|string|Items which have emailFields equal to the query value |
 
 Date Time:
 * **Type:** Date Time
