@@ -1,9 +1,9 @@
 # Models, Properties and Queries
-Dragonfruit translates JSON data into Swagger models which can be accessed by API endpoints and filtered by queries.  
+Dragonfruit translates JSON data into Swagger models which can be accessed by API endpoints and filtered by queries. 
 
-Dragonfruit will store your sample data as the **Example** for properties and elements in the Swagger specification.
+The structure of your data governs both the structure of the APIs and the available queries. 
 
-The property names in your sample data  will become the property names in the Swagger model.  Query parameters are similarly named after the property they query.  For example, this sample data
+Property names in your sample data  will become the property names in the Swagger model.  Query parameters are similarly named after the property they query.  For example, this sample data:
 ```json
     {
         "numField": 1,
