@@ -6,18 +6,29 @@ Go to the [Dragonfruit Starter](https://github.com/ideo/dragonfruit-starter) rep
 # What Dragonfruit Does
 Dragonfruit introspects your sample data, translates it into an API specification, and then serves APIs based on that specification.  
 
-Detailed Documentation
-* How Dragonfruit builds API endpoints
-* How Dragonfruit parses your data into models and queries
+# Detailed Documentation
+* [How Dragonfruit builds API endpoints](https://github.com/ideo/dragonfruit/wiki/1.-Endpoints-and-Operations)
+* [How Dragonfruit parses your data into models and queries](https://github.com/ideo/dragonfruit/wiki/2.-Models-and-Queries)
 * Best practices for structuring your sample data
 * Other tips and common questions
 
 # Using Dragonfruit from the command line
+Check out the documentation at [Dragonfruit CLI](https://github.com/ideo/dragonfruit-cli).
 
 # Contributing
+We welcome contributions.  Your code is awesome. 
 
+Please read [Dragonfruit's application architecture] to get a sense of the different components within the codebase.  
 
-# How is the project set up?
+Some things we'd love to have:
+
+* Support for more database back-ends
+* Support and validation for more string formats
+* More examples and quick starts
+
+Please send contributions as a pull request, make sure your changes compile and are formatted with [Gofmt](https://golang.org/cmd/gofmt/), and ensure that all changes pass tests defined in [Dragonfruit Testing](https://github.com/ideo/dragonfruit-testing). 
+
+# Where is everything in the project?
 The Dragonfruit project contains several repositories:
 * [Dragonfruit Core](https://github.com/ideo/dragonfruit) - the internal libraries for Dragonfruit (mainly for people who want to develop new functionality)
 * [Dragonfruit CLI](https://github.com/ideo/dragonfruit-cli) - the command line interface for Dragonfruit
