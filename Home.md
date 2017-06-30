@@ -6,6 +6,8 @@ Go to the [Dragonfruit Starter](https://github.com/ideo/dragonfruit-starter) rep
 # What Dragonfruit Does
 Dragonfruit introspects your sample data, translates it into an API specification, and then serves APIs based on that specification.  This allows you to quickly build, test and tweak APIs and data models.  
 
+Dragonfruit uses the [Swagger](https://swagger.io/) API specification format, and so plays nicely with the larger Swagger tooling ecosystem.  
+
 # Installing and using Dragonfruit from the command line
 To install Dragonfruit on Macs use Homebrew: `brew install dragonfruit`.  For other systems or check out the instructions to [build from source](https://github.com/ideo/dragonfruit-cli).
 
