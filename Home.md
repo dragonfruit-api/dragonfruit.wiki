@@ -14,9 +14,9 @@ To install Dragonfruit on Macs use Homebrew: `brew install dragonfruit`.  For ot
 For more information on running Dragonfruit, check out the documentation at [Dragonfruit CLI](https://github.com/ideo/dragonfruit-cli).
 
 # Detailed Documentation
-* [How Dragonfruit builds API endpoints](https://github.com/ideo/dragonfruit/wiki/1.-Endpoints-and-Operations)
-* [How Dragonfruit parses your data into models and queries](https://github.com/ideo/dragonfruit/wiki/2.-Models-and-Queries)
-* Best practices for structuring your sample data
+* [How Dragonfruit builds API endpoints](../1.-Endpoints-and-Operations)
+* [How Dragonfruit parses your data into models and queries](../2.-Models-and-Queries)
+* [Best practices and opinions](../3.-Best-Practices-and-Opinions)
 * Other tips and common questions
 
 
