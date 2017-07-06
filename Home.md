@@ -31,6 +31,7 @@ Some things we'd love to have:
 * Support and validation for more string formats
 * More examples and quick starts
 * Better installation and distribution on non-Macintosh systems
+* Support for more types of sample data (like CSV)
 
 Please send contributions as a pull request, make sure your changes compile and are formatted with [Gofmt](https://golang.org/cmd/gofmt/), and ensure that all changes pass tests defined in [Dragonfruit Testing](https://github.com/ideo/dragonfruit-testing). 
 
